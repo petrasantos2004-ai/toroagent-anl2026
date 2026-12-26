@@ -1,0 +1,5 @@
+negmas>=0.15.4
+numpy
+pandas
+attrs
+scipy
